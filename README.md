@@ -1,5 +1,3 @@
-# .github
-iZotope RX 12 Advanced — full audio restoration suite with every module unlocked. Full unlocked build, no key or account, updated 24.12.2026 for Windows 10/11.
 <p align="center">
   <a href="#preview">Preview</a> · <a href="#features">Features</a> · <a href="#overview">Overview</a> · <a href="#requirements">Requirements</a> · <a href="#setup">Setup</a> · <a href="#faq">FAQ</a>
 </p>
